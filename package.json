@@ -1,0 +1,12 @@
+{
+  "name": "fb-video-downloader",
+  "version": "1.0.0",
+  "description": "Personal Facebook public video downloader",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
